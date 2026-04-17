@@ -1,0 +1,237 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    display: flex;
+    justify-content: center;
+    /* align-items: center;  */
+    height: 100vh;
+    overflow-x: hidden;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+hr {
+    height: 70px;
+}
+
+.second-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    gap: 650px;
+    width: 1900px;
+    height: 75px;
+    background-color: #fff;
+    /* border-radius: 20px; */
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 30px;
+}
+
+header p {
+    color: #eee;
+}
+
+.heart {
+    color: #ddd;
+}
+
+nav a {
+    color: black;
+    font-size: 16px;
+    font-style: bold;
+}
+
+nav a:hover {
+    color: purple;
+    font-size: 20px;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* LEFT CARD */
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 380px;
+    box-shadow: 0 10px 30px rgb(133, 31, 236);
+
+}
+
+.logo {
+    color: #6c2bd9;
+    font-weight: bold;
+    margin-bottom: 20px;
+    padding-top: 25px;
+    padding-left: 10px;
+}
+
+h2 {
+    margin: 0;
+    margin-bottom: 5px;
+}
+
+p {
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 12px;
+}
+
+input:not(.special) {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+    max-width: 100%;
+}
+
+.error {
+    font-size: 11px;
+    color: #a000ff;
+    margin-bottom: 10px;
+}
+
+.password-box {
+    position: relative;
+}
+
+.show {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 12px;
+    cursor: pointer;
+    color: #6c2bd9;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 0px;
+    font-size: 12px;
+    /* margin: 10px 0; */
+}
+
+.checkbox p {
+    margin: 0;
+}
+
+/* .checkbox .special{
+width: 50px;
+padding: 0;
+margin:0 ;
+color: brown;
+} */
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #7b2ff7, #9d4edd);
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-style: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.signup {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+/* RIGHT CARD */
+.info-card {
+    width: 400px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgb(133, 31, 236)
+}
+
+.info-card h3 {
+    margin-top: 0;
+}
+
+.info-item {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: gray;
+}
+
+.pictures {
+    /* display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items:center ; */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    height: auto;
+    max-width: 100%;
+    /* margin-top: 15px; */
+}
+
+.badge {
+    width: 85%;
+    height: 85%;
+    border-radius: 12px;
+    background: #eee;
+}
+
+/* @media (max-width: 768px) {
+
+    .container,
+    .cards,
+    .header {
+    flex-direction: column;
+    align-items: center;
+}
+
+    .card {
+    width: 90%;
+    }
+
+    .header {
+    text-align: center;
+}
+} */
